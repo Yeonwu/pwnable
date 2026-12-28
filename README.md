@@ -2,7 +2,7 @@
 
 ## Toddler's Bottle
 
-- [x] [fd](https://pwnable.kr/play/1) · [풀이](./1_fd/readme)
+- [x] [fd](https://pwnable.kr/play/1) · [solution](./1_fd/readme)
 - [ ] [collision](https://pwnable.kr/play/2)
 - [ ] [bof](https://pwnable.kr/play/3)
 - [ ] [passcode](https://pwnable.kr/play/16)
