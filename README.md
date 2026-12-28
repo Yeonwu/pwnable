@@ -2,8 +2,8 @@
 
 ## Toddler's Bottle
 
-- [x] [fd](https://pwnable.kr/play/1) · [solution](./1_fd/readme)
-- [ ] [collision](https://pwnable.kr/play/2)
+- [x] [fd](https://pwnable.kr/play/1) / [solution](./1_fd/readme.md)
+- [x] [collision](https://pwnable.kr/play/2) / [solution](./2_collision/readme.md) 
 - [ ] [bof](https://pwnable.kr/play/3)
 - [ ] [passcode](https://pwnable.kr/play/16)
 - [ ] [random](https://pwnable.kr/play/17)
