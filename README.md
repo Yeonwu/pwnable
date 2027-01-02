@@ -5,7 +5,7 @@
 - [x] [fd](https://pwnable.kr/play/1) / [solution](./1_fd/readme.md)
 - [x] [collision](https://pwnable.kr/play/2) / [solution](./2_collision/readme.md) 
 - [x] [bof](https://pwnable.kr/play/3) / [solution](./3_bof/readme.md)
-- [ ] [passcode](https://pwnable.kr/play/16)
+- [x] [passcode](https://pwnable.kr/play/16) / [solution](./4_passcode/readme.md)
 - [ ] [random](https://pwnable.kr/play/17)
 - [ ] [input2](https://pwnable.kr/play/19)
 - [ ] [leg](https://pwnable.kr/play/21)

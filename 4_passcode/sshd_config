@@ -1,0 +1,10 @@
+Port 2224
+HostKey /var/lib/passcode-ssh/host_ed25519
+AuthorizedKeysFile /etc/ssh/passcode.pub
+AllowUsers passcode_pwn
+PermitRootLogin no
+AuthenticationMethods publickey
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+DisableForwarding yes
+Subsystem sftp internal-sftp
